@@ -1,0 +1,5 @@
+# Personal / sensitive files
+*cron*
+*schedule*
+*.env
+*.local*
